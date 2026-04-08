@@ -1,6 +1,6 @@
 package decorators
 
-import "go-bt/core"
+import "github.com/rvitorper/go-bt/core"
 
 type Inverter[T any] struct {
 	child core.Command[T]

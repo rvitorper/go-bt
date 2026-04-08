@@ -2,8 +2,8 @@ package composite
 
 import (
 	"context"
-	"go-bt/core"
-	"go-bt/leaf"
+	"github.com/rvitorper/go-bt/core"
+	"github.com/rvitorper/go-bt/leaf"
 	"testing"
 )
 

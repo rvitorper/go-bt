@@ -1,6 +1,6 @@
 package dummy
 
-import "go-bt/core"
+import "github.com/rvitorper/go-bt/core"
 
 type Success[T any] struct{}
 

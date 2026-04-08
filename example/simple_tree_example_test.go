@@ -2,9 +2,9 @@ package example
 
 import (
 	"context"
-	"go-bt/composite"
-	"go-bt/core"
-	"go-bt/leaf"
+	"github.com/rvitorper/go-bt/composite"
+	"github.com/rvitorper/go-bt/core"
+	"github.com/rvitorper/go-bt/leaf"
 	"testing"
 	"time"
 )

@@ -1,6 +1,6 @@
 package composite
 
-import "go-bt/core"
+import "github.com/rvitorper/go-bt/core"
 
 type Selector[T any] struct {
 	children []core.Command[T]

@@ -1,6 +1,6 @@
 package leaf
 
-import "go-bt/core"
+import "github.com/rvitorper/go-bt/core"
 
 type Action[T any] struct {
 	predicate func(ctx *core.BTContext[T]) int

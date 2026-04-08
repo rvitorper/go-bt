@@ -1,7 +1,7 @@
 package decorators
 
 import (
-	"go-bt/core"
+	"github.com/rvitorper/go-bt/core"
 	"time"
 )
 

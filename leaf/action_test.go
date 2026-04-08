@@ -2,7 +2,7 @@ package leaf
 
 import (
 	"context"
-	"go-bt/core"
+	"github.com/rvitorper/go-bt/core"
 	"testing"
 )
 
